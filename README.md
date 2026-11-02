@@ -2,9 +2,9 @@
 
 Die PlayPuls-App für **Windows 64-Bit (x64)** verbindet deinen PC und die PlayPuls-Mod für Landwirtschafts-Simulator 25 mit deiner PlayPuls-Community. Eine 32-Bit-Ausgabe wird nicht angeboten.
 
-**Veröffentlicht: Version 0.0.0.6.** Installer, Portable-Paket, passende LS25-Mod und readme.txt findest du im [öffentlichen Release](https://github.com/Jan204/PlayPuls-Updates/releases/tag/v0.0.0.6).
+**Release-Vorbereitung: Version 0.0.0.7; noch nicht veröffentlicht.** Installer, Portable-Paket, passende LS25-Mod und readme.txt sind vorbereitet. Die Downloadlinks für 0.0.0.7 gelten erst nach einer späteren Veröffentlichung; aktuell bleibt 0.0.0.6 veröffentlicht.
 
-[Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Downloads](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung](https://github.com/Jan204/PlayPuls-Updates/blob/main/INSTALLATION.md) · [Patchnotes und Hilfe als Textdatei](https://github.com/Jan204/PlayPuls-Updates/releases/download/v0.0.0.6/readme.txt)
+[Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Downloads](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung](https://github.com/Jan204/PlayPuls-Updates/blob/main/INSTALLATION.md) · [Patchnotes und Hilfe als Textdatei](https://github.com/Jan204/PlayPuls-Updates/releases/download/v0.0.0.7/readme.txt)
 
 ## So funktioniert die Verbindung
 
@@ -12,9 +12,9 @@ Die PlayPuls-App für **Windows 64-Bit (x64)** verbindet deinen PC und die PlayP
 
 Für Online-Funktionen arbeiten App und Mod zusammen. Die Mod kann Aufgaben, Handel und den lokalen Fuhrpark auch offline ohne App und ohne Code verwenden. Offline-Planungen bleiben lokal, bis du sie nach einer späteren Verbindung ausdrücklich zur Übertragung bestätigst.
 
-## Neu in 0.0.0.6
+## Neu in 0.0.0.7
 
-PlayPuls-Modupdates unabhängig vom Tool prüfen und herunterladen, Server per Ziehen sortieren und betroffene Modversionen per Mausover ansehen. Modabgleich, Austausch vorhandener Server-Mods und das Feldübertragungsfenster wurden überarbeitet. Unterstützte Fahrzeugdaten können um Betriebsstunden und Schaden ergänzt werden. [Patchnotes](PATCHNOTES_0.0.0.6.md).
+Gezielte Moddownloads ohne wiederholtes Herunterladen unveränderter ZIPs, der Button „Mods Updaten“, eine zuverlässigere Modlistenprüfung und ein besser erreichbarer Speichern-Button. [Kompakte Patchnotes](PATCHNOTES_0.0.0.7.md).
 
 ## Was bietet das Tool?
 
@@ -33,11 +33,11 @@ Welche Daten und Aktionen verfügbar sind, hängt von deiner Discord-Community, 
 
 ## Download und Installation
 
-Für Windows mit 64 Bit. Im veröffentlichten Release 0.0.0.6 stehen der `.exe`-Installer, das Portable-`.zip` sowie die passende LS25-Mod bereit. Jede Download-Datei und `update.json` erhalten eine eigene `.sha256`-Prüfsummendatei. Für das Portable-Paket den gesamten Inhalt entpacken und anschließend `PlayPuls.exe` öffnen.
+Für Windows mit 64 Bit. Für das Release 0.0.0.7 werden der `.exe`-Installer, das Portable-`.zip` sowie die passende LS25-Mod vorbereitet. Jede Download-Datei und `update.json` erhalten eine eigene `.sha256`-Prüfsummendatei. Für das Portable-Paket den gesamten Inhalt entpacken und anschließend `PlayPuls.exe` öffnen.
 
 [Zur Installation und Einrichtung der veröffentlichten Version](https://github.com/Jan204/PlayPuls-Updates/blob/main/INSTALLATION.md)
 
-**1:1-Sync:** Wenn du ihn aktivierst, hat der Serverstand Vorrang. Abweichende lokale Mod-ZIPs werden ersetzt und zusätzliche lokale Mod-ZIPs gelöscht. Andere Dateien und Unterordner bleiben bestehen. Eigene Modänderungen vorher außerhalb des Modordners sichern. Während LS25 läuft, wartet der automatische Download; manuelle Mod-Downloads bleiben ergänzend.
+**1:1-Sync:** Wenn du ihn aktivierst, hat der Serverstand Vorrang. Lokale Mod-ZIPs mit abweichender Version werden ersetzt und zusätzliche lokale Mod-ZIPs gelöscht. Andere Dateien und Unterordner bleiben bestehen. Eigene Modänderungen vorher außerhalb des Modordners sichern. Während LS25 läuft, wartet der automatische Download; manuelle Mod-Downloads bleiben ergänzend.
 
 ## Häufige Fragen
 
@@ -65,7 +65,7 @@ Ab App 0.0.0.6 wird der getrennte, signierte Modkanal beim Start und anschließe
 
 Öffne **Einstellungen → Updates prüfen**. Ein verfügbares Update wird im Programm heruntergeladen und vor der Installation geprüft. Dafür muss ein veröffentlichtes Paket mit digital signierten Updateinformationen vorliegen. Der Updater prüft die Signatur sowie Dateigröße und SHA-256 des Installers. Prüfsummen allein ersetzen keine Signatur. Änderungen mit derselben Versionsnummer lösen kein Versionsupdate aus. Während LS25 läuft, wird kein Toolupdate installiert.
 
-Nach dem geprüften Download wählst du „Jetzt neu starten“ oder „Später neu starten“. Auch automatisch heruntergeladene Updates warten auf diese Bestätigung. Wer bereits das lokale Testpaket 0.0.0.6 nutzt, installiert den öffentlichen Installer manuell, da dieselbe Versionsnummer keinen Updatehinweis auslöst.
+Nach dem geprüften Download wählst du „Jetzt neu starten“ oder „Später neu starten“. Auch automatisch heruntergeladene Updates warten auf diese Bestätigung. Wer bereits das lokale Testpaket 0.0.0.7 nutzt, installiert den öffentlichen Installer manuell, da dieselbe Versionsnummer keinen Updatehinweis auslöst.
 
 ### Kann ich ohne Verbindung alle gespeicherten Daten verwenden?
 
@@ -78,7 +78,11 @@ Private Online-Daten aus dem App-Cache erfordern weiterhin eine aktuelle Rechtep
 
 ## Hilfe
 
-### VirusTotal und Windows-Hinweis zu 0.0.0.6
+### VirusTotal zu 0.0.0.7 – noch offen
+
+Die finalen Dateien sind noch nicht abschließend geprüft. Vor Veröffentlichung werden die dateigenauen Berichte ergänzt. [Prüfstatus](VIRUSTOTAL_0.0.0.7.md).
+
+### Frühere VirusTotal-Berichte zu 0.0.0.6
 
 [VirusTotal-Prüfbericht für PlayPuls 0.0.0.6 – Installer](https://www.virustotal.com/gui/file/57c2040962a06650008cb8e21a28f18ad6b45d4d364db37a2b5d1c0ec5409663) – 1 von 70 Engines meldet einen Verdacht.
 
