@@ -6,9 +6,6 @@ Ihr könnt eine Aufgabe direkt im HUD anheften, den Traktor für die nächste Fa
 
 ## Windows-Tool
 
-- **Geprüfte Lösungen.** Für neue Einreichungen erzeugt PlayPuls ein Erkennungsmerkmal aus der Meldung. Nach Freigabe steht die Lösung auch anderen Nutzern mit der aktualisierten App zur Verfügung. Hinweise zu TrackIR und zum belegten Port werden getrennt zugeordnet. Die Kategorie „Sonstiges“ allein löst keinen Treffer aus.
-- **Lösungskatalog.** Beim ersten Scan ohne Internet nutzt PlayPuls die zuletzt gespeicherten Lösungen. Ein verspäteter Abruf kann einen neueren manuellen Abgleich nicht mehr ersetzen. Unter **Logs → Logdatei → Fehleranalyse** zeigt die Liste, wie viele Gruppen eine geprüfte Lösung haben.
-- **Google-Suche.** Im Rechtsklickmenü könnt ihr vor der Suche den bereinigten Meldungstext prüfen, ändern oder selbst Suchbegriffe eingeben. Erst nach Bestätigung öffnet sich Google.
 - **Höfe → Karte.** Die Karte zeigt Feldgrenzen, Kulturen, Wachstum und passende Aufgaben. Eine gelbe Markierung weist auf Aufgaben hin. Die Ansicht nutzt lokal gespeicherte Kartendaten und bereits geladene Aufträge. Nach Spielende seht ihr den letzten gespeicherten Stand mit Zeitangabe. Fehlt das Kartenbild, bleiben die Feldumrisse sichtbar.
 - **Spielstart & Profile.** Legt für eure Spielumgebungen eigene Profile an, wählt ein Standardprofil und ordnet die Modordner zu. Profile lassen sich importieren und exportieren. Wechselt das aktive Profil bei beendetem LS25.
 - **Änderungsverlauf.** Unter „Einstellungen“ könnt ihr Änderungen an Mods, Servern, Aufgaben, Handel, Profilen, Einstellungen und Updates nachverfolgen. Ein Doppelklick öffnet die Details mit Zeitpunkt, Quelle und den erfassten Werten vor und nach der Änderung. Für Servereinträge gelten eure Leserechte. Lokale Einträge bleiben auf dem PC.

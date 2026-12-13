@@ -19,8 +19,6 @@ Für Online-Funktionen arbeiten App und Mod zusammen. Die Mod kann Aufgaben, Han
 
 ## Neu in 1.0.0.4
 
-Die Fehleranalyse unterscheidet jetzt auch Meldungen aus der Kategorie „Sonstiges“, etwa TrackIR und einen belegten Port. Nach dem Abgleich siehst du die jeweils passende freigegebene Lösung. Vor einer Google-Suche kannst du den bereinigten Meldungstext prüfen und ändern.
-
 Die Hofkarte im Tool zeigt Felder und passende Aufgaben aus den lokalen Daten. Im Spiel kannst du Aufträge mit einem Rechtsklick anheften und Fahrzeuge im HUD reservieren. Beim Handel bleiben Ware und Lieferstand auch im minimierten HUD sichtbar.
 
 [Alle Änderungen in 1.0.0.4](PATCHNOTES_1.0.0.4.md) · [LS25-Mod 1.0.0.2](PATCHNOTES_MOD_1.0.0.2.md)
