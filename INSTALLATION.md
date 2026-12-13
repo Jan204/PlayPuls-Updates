@@ -1,4 +1,4 @@
-# PlayPuls 1.0.0.3 einrichten
+# PlayPuls 1.0.0.4 einrichten
 
 Windows 64-Bit (x64). [Anleitung und FAQ](https://play-puls.de/ls-tool)
 
@@ -20,7 +20,7 @@ LS25 vollständig schließen. In Einstellungen das LS25-Profil und die Spielanwe
 
 Ein grüner Haken neben „PlayPuls-Mod“ zeigt den neuesten geprüften Modstand im gewählten Ordner. Ein gelbes Ausrufezeichen weist auf ein verfügbares Update hin.
 
-Alternativ unter Einstellungen → Mod & Updates → „PlayPuls Mod speichern unter…“ die Mod an einem beliebigen Ort speichern und selbst in den Modordner kopieren. Vorhandene Moddateien nur bei geschlossenem Spiel ersetzen.
+Alternativ unter Einstellungen → Mod & Updates → „PlayPuls Mod speichern unter…“ die Mod an einem beliebigen Ort speichern und selbst in den Modordner kopieren. Beende LS25 vor dem Austausch vollständig und starte es danach neu. Ein erneutes Laden des Spielstands allein reicht nicht aus.
 
 ### 4. LS25 starten
 
@@ -34,6 +34,8 @@ In der App Einstellungen → Mod & Updates → Mod-ID · Eigene Spielverbindung 
 
 Mit Strg+P das PlayPuls-HUD öffnen. Mit der mittleren Maustaste den Mauszeiger aktivieren. Im HUD „Einstellungen“ öffnen, den Code eingeben und „Discord verbinden“ wählen. Die bestätigte Verbindung abwarten.
 
+Nutze für ein LS25-Profil immer nur eine laufende App. Beende eine zweite Installation oder die portable Ausgabe vollständig. Minimieren reicht nicht.
+
 Discord-Anmeldung in der App und Spielverbindung per Code sind zwei getrennte Schritte. Die bestätigte Spielverbindung bleibt auf diesem PC gespeichert. Bei unveränderter und weiterhin berechtigter Zuordnung brauchst du nach einem normalen Neustart keinen neuen Code. Bei einer anderen Community, einem anderen Server oder Aufgabenbereich einen neuen Code anfordern und in der Mod eingeben. Ein neuer Code kann die alte Verbindung ersetzen. Ein Hofwechsel innerhalb desselben Aufgabenbereichs benötigt keinen neuen Code.
 
 
@@ -41,7 +43,7 @@ Discord-Anmeldung in der App und Spielverbindung per Code sind zwei getrennte Sc
 
 Im Mod-HUD unter Einstellungen „Offline-Modus“ einschalten. Aufgaben und Handelsaufträge werden auf diesem PC je Spielstand und Spielhof gespeichert. Der Fuhrpark kommt direkt aus dem Spiel. App und Verbindungscode sind dafür nicht nötig. Spielstanddaten und lokale Planungen bleiben dabei auf diesem PC. Wenn die App läuft, kann der geöffnete ModHub-Reiter die öffentliche Liste auch ohne Discord-Anmeldung laden.
 
-Für eine spätere Übertragung die App öffnen, das gewünschte Ziel auswählen und einen neuen Code in der Mod verbinden. Erst nach ausdrücklicher Bestätigung in der App werden offene lokale Planungen als neue offene Einträge übertragen. Passende Ziele und Früchte müssen im Online-Bereich vorhanden sein. Erledigte Arbeitsschritte, Lieferungen und Geld werden nicht nachgebucht. Lokale Planungen werden nicht zwischen Mitspielern verteilt.
+Für eine spätere Übertragung die App öffnen, das gewünschte Ziel prüfen und die Spielverbindung herstellen. Unter „Arbeitsplan & HUD“ kannst du die Übernahme von Offline-Aufgaben einstellen. Automatisch funktioniert sie nur bei eindeutiger Hofzuordnung. Handelsaufträge überträgst du manuell. Passende Ziele und Früchte müssen im Online-Bereich vorhanden sein. Erledigte Arbeitsschritte, Lieferungen und Geld werden nicht nachgebucht. Lokale Planungen werden nicht zwischen Mitspielern verteilt.
 
 
 ## Serververwaltung und Sync
@@ -61,17 +63,17 @@ Ein früher eingerichteter ergänzender Abgleich wird erst durch bewusstes Aus- 
 - Mittlere Maustaste: Mausfunktion bei geöffnetem HUD ein- oder ausschalten.
 - HUD-Kopfzeile ziehen: HUD verschieben.
 - „Alle Anzeigen“: größere Übersicht zum gewählten Reiter öffnen.
-- „Version 1.0.0.3“ unter Info & Hilfe: die Versionsübersicht öffnen.
+- „Version 1.0.0.4“ unter Info & Hilfe: die Versionsübersicht öffnen.
 
 Wenn Daten fehlen, zuerst Community, Server, Bereich / Hof und Rechte prüfen. Anschließend den Verbindungsstatus unter Einstellungen → Verbindung & Diagnose ansehen. Bei einem abgelaufenen Code einen neuen anfordern. „Verbindung trennen“ entfernt den lokalen Zugang auch dann, wenn eine Online-Abmeldung nicht bestätigt werden kann.
 
-Im Offline-Modus werden keine Kontodaten aus der Webseite geladen. Eine leere Offline-Liste bedeutet nicht, dass Online-Aufgaben gelöscht wurden. Neue Offline-Planungen bleiben getrennt von den Online-Daten.
+Im Offline-Modus werden keine Kontodaten aus der Webseite geladen. Eine leere Offline-Liste bedeutet nicht, dass Online-Aufgaben gelöscht wurden. Welche Aufgaben nach dem Wiederverbinden übernommen werden, stellst du unter „Arbeitsplan & HUD“ ein.
 
 Ist das Spiel noch geöffnet, können Modinstallation, Ordnerwechsel und automatische Downloads warten. LS25 vollständig beenden und danach erneut versuchen.
 
-Der interaktive Installer bietet „Versionsübersicht öffnen?“ als freiwillige Auswahl an. Du findest die Übersichten auch unter Info & Hilfe → Version 1.0.0.3.
+Der Installer bietet „Versionsübersicht öffnen?“ als freiwillige Auswahl an. Unter der Kurzfassung kannst du „Vollständige Patchnotes“ aufklappen. Du findest die Übersichten auch unter Info & Hilfe → Version 1.0.0.4.
 
-Unter Einstellungen → Darstellung kannst du eine vorgegebene oder eigene Akzentfarbe wählen und ein JPG-, PNG- oder WebP-Bild als Hintergrund verwenden. Die App zeigt die Vorschau sofort an. Mit „Speichern“ übernimmst du die Auswahl.
+Unter Einstellungen → Darstellung kannst du eine vorgegebene oder eigene Akzentfarbe wählen und ein JPG-, PNG- oder WebP-Bild als Hintergrund verwenden. PlayPuls speichert Farbschema und Akzentfarbe sofort.
 
 Weitere Anleitung und FAQ: https://play-puls.de/ls-tool
 PlayPuls: https://play-puls.de
@@ -82,15 +84,15 @@ Game News, Guides uvm.: https://dein-gamepuls.de
 
 PlayPuls prüft beim Start und während des Betriebs auf Toolupdates. Mit „Updates prüfen“ lässt sich die Prüfung jederzeit anstoßen. Bei einem neuen Angebot „Herunterladen“ wählen, um den Download zu starten, oder mit „Später“ verschieben. Der Button „Update herunterladen“ in den Einstellungen öffnet die Abfrage erneut. Nach dem geprüften Download „Jetzt neu starten“ oder „Später neu starten“ wählen. Während LS25 läuft, ist die Installation gesperrt.
 
-Für ein lokales Testpaket PlayPuls zuerst schließen und das Setup manuell ausführen. Die automatische Updateprüfung bietet höhere Versionsnummern an. Beim Portable-Paket einen frisch entpackten Ordner verwenden. Host und Mitspieler benötigen dieselbe Mod-ZIP.
+Wer schon einen Teststand mit derselben Versionsnummer nutzt, beendet PlayPuls und installiert das neue Setup manuell. Die automatische Updateprüfung bietet höhere Versionsnummern an. Beim Portable-Paket einen frisch entpackten Ordner verwenden. Host und Mitspieler benötigen dieselbe Mod-ZIP.
 
 ## Automatische Feldübertragung
 
-Verwende die mitgelieferte PlayPuls-Mod 0.0.0.9. Nach der Spielverbindung zeigt die App bei einem neu erkannten selbst gehosteten Spielstand eine Freigabeabfrage für die Übertragung. „Nein“ pausiert die Spielstanddaten. Du kannst die Freigabe später unter Einstellungen → Mod & Updates → Spielstand-Sync erteilen.
+Verwende die mitgelieferte PlayPuls-Mod 1.0.0.2. Nach der Spielverbindung zeigt die App bei einem neu erkannten selbst gehosteten Spielstand eine Freigabeabfrage für die Übertragung. „Nein“ pausiert die Spielstanddaten. Du kannst die Freigabe später unter Einstellungen → Mod & Updates → Spielstand-Sync erteilen.
 
 Bei einer eingerichteten Dedicated-Feldquelle übernimmt die App die bestätigte Serverzeitzone und überträgt vollständige, frische Feldproben. Die Website zeigt Kartenbild und Feldumrisse an, wenn die passende Quelle diese Daten liefert.
 
-Die Änderungen stehen in der lokalen Versionsübersicht unter Info & Hilfe → Version 1.0.0.3.
+Die Änderungen stehen in der lokalen Versionsübersicht unter Info & Hilfe → Version 1.0.0.4.
 
 ## PlayPuls Mod separat aktualisieren
 

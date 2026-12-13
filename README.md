@@ -2,18 +2,24 @@
 
 Die PlayPuls-App für **Windows 64-Bit (x64)** verbindet deinen PC und die PlayPuls-Mod für Landwirtschafts-Simulator 25 mit deiner PlayPuls-Community. Eine 32-Bit-Ausgabe wird nicht angeboten.
 
-**Aktuelle Version: 1.0.0.3.** Das Setup und das
-Portable-Paket enthalten die PlayPuls-Mod 0.0.0.9 und die vollständige
+**PlayPuls 1.0.0.4 für Windows.** Das Setup und das
+Portable-Paket enthalten die PlayPuls-Mod 1.0.0.2 und die vollständige
 Versionshistorie als `readme.html` und `readme.txt`. Die HTML-Übersicht
 ist am Ende der Installation und unter **Info & Hilfe → Version** erreichbar.
 
-[Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Öffentlich verfügbare Version](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung für 1.0.0.3](INSTALLATION.md)
+[Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Öffentlich verfügbare Version](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung für 1.0.0.4](INSTALLATION.md)
 
 ## So funktioniert die Verbindung
 
 ![So kommunizieren App, Tool und PlayPuls-Server](assets/playpuls-verbindung-einfach-erklaert.jpeg)
 
 Für Online-Funktionen arbeiten App und Mod zusammen. Die Mod kann Aufgaben, Handel und den lokalen Fuhrpark auch offline ohne App und ohne Code verwenden. Offline-Planungen bleiben lokal, bis du sie nach einer späteren Verbindung ausdrücklich zur Übertragung bestätigst.
+
+## Neu in 1.0.0.4
+
+Die Hofkarte im Tool zeigt Felder und passende Aufgaben aus den lokalen Daten. Im Spiel kannst du Aufträge mit einem Rechtsklick anheften und Fahrzeuge im HUD reservieren. Beim Handel bleiben Ware und Lieferstand auch im minimierten HUD sichtbar.
+
+[Alle Änderungen in 1.0.0.4](PATCHNOTES_1.0.0.4.md) · [LS25-Mod 1.0.0.2](PATCHNOTES_MOD_1.0.0.2.md)
 
 ## Neu in 1.0.0.3
 
@@ -42,6 +48,7 @@ dem ersten Abgleich zur Bestätigung an. [Patchnotes 1.0.0](PATCHNOTES_1.0.0.md)
 
 ## Versionshistorie
 
+- [1.0.0.4](PATCHNOTES_1.0.0.4.md)
 - [1.0.0.3](PATCHNOTES_1.0.0.3.md)
 - [1.0.0.2](PATCHNOTES_1.0.0.2.md)
 - [1.0.0.1](PATCHNOTES_1.0.0.1.md)
@@ -71,7 +78,7 @@ Welche Daten und Aktionen verfügbar sind, hängt von deiner Discord-Community, 
 
 ## Download und Installation
 
-Der Installer und das Portable-Paket für 1.0.0.3 setzen Windows mit 64 Bit voraus. Für das Portable-Paket den gesamten Inhalt entpacken und anschließend `PlayPuls.exe` öffnen. Die öffentlich verfügbaren Pakete stehen bei den [Downloads](https://github.com/Jan204/PlayPuls-Updates/releases/latest).
+Der Installer und das Portable-Paket für 1.0.0.4 setzen Windows mit 64 Bit voraus. Für das Portable-Paket den gesamten Inhalt entpacken und anschließend `PlayPuls.exe` öffnen. Die öffentlich verfügbaren Pakete stehen bei den [Downloads](https://github.com/Jan204/PlayPuls-Updates/releases/latest).
 
 [Zur Installation und Einrichtung der veröffentlichten Version](https://github.com/Jan204/PlayPuls-Updates/blob/main/INSTALLATION.md)
 
@@ -93,7 +100,7 @@ Ja. Unter **Tools → Modordner** kannst du mehrere benannte Ordnerprofile speic
 
 ### Werden meine Logs automatisch hochgeladen?
 
-Die Logansicht liest Dateien nur auf deine Aktion hin lokal ein. Die Originaldatei wird dabei nicht verändert. Warnungen und Fehler kannst du selbst exportieren.
+Die Fehleranalyse wertet deine LS25-Logdatei lokal aus. Die Originaldatei bleibt unverändert. Du kannst Warnungen und Fehler exportieren und einen einzelnen Lösungsvorschlag nach Prüfung der Vorschau einreichen.
 
 ### Wie funktionieren PlayPuls-Modupdates?
 
@@ -115,6 +122,18 @@ Private Online-Daten aus dem App-Cache erfordern weiterhin eine aktuelle Rechtep
 - [GamePuls](https://dein-gamepuls.de): Gaming-News, Guides und Tests rund ums Gaming.
 
 ## Hilfe
+
+Die folgenden Prüfberichte gelten jeweils nur für die angegebene Version und die darin genannten Dateien.
+
+### VirusTotal zu PlayPuls 1.0.0.4
+
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Installer](https://www.virustotal.com/gui/file/8f2ef4532de1d744896b7eb158ee2769e416fc964afa04648e8e38a8c31be555) – 1 von 63 Engines meldet einen Verdacht.
+
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Programmdatei](https://www.virustotal.com/gui/file/82ca8767607b47489972249f36ba5ec09b1ebb59fa94f4fad7075de64a189cba) – 3 von 69 Engines melden einen Verdacht.
+
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Portable ZIP](https://www.virustotal.com/gui/file/eb772c3162c7ebbf9cb915916c7cbc1f6a336567b18500f6ca670888ebc455d9) – Keine Erkennung bei 64 Engines.
+
+Alle vier Fundnamen waren bereits bei 1.0.0.2 dokumentiert. Die Prüfung des Archivs ersetzt die Prüfung der enthaltenen EXE nicht. [Fundnamen und Prüfungen ohne Ergebnis](VIRUSTOTAL_1.0.0.4.md)
 
 ### VirusTotal zu PlayPuls 1.0.0.3
 
