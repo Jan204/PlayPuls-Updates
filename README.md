@@ -9,6 +9,8 @@ ist am Ende der Installation und unter **Info & Hilfe → Version** erreichbar.
 
 [Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Öffentlich verfügbare Version](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung für 1.0.0.4](INSTALLATION.md)
 
+**Korrektur für 1.0.0.4.** Wenn du 1.0.0.4 bereits nutzt, lade das aktuelle Setup manuell herunter und installiere es bei geschlossenem PlayPuls und LS25. Bei gleicher Versionsnummer bietet das Tool kein automatisches Update an. Die Mod bleibt bei 1.0.0.2.
+
 ## So funktioniert die Verbindung
 
 ![So kommunizieren App, Tool und PlayPuls-Server](assets/playpuls-verbindung-einfach-erklaert.jpeg)
@@ -16,6 +18,8 @@ ist am Ende der Installation und unter **Info & Hilfe → Version** erreichbar.
 Für Online-Funktionen arbeiten App und Mod zusammen. Die Mod kann Aufgaben, Handel und den lokalen Fuhrpark auch offline ohne App und ohne Code verwenden. Offline-Planungen bleiben lokal, bis du sie nach einer späteren Verbindung ausdrücklich zur Übertragung bestätigst.
 
 ## Neu in 1.0.0.4
+
+Die Fehleranalyse unterscheidet jetzt auch Meldungen aus der Kategorie „Sonstiges“, etwa TrackIR und einen belegten Port. Nach dem Abgleich siehst du die jeweils passende freigegebene Lösung. Vor einer Google-Suche kannst du den bereinigten Meldungstext prüfen und ändern.
 
 Die Hofkarte im Tool zeigt Felder und passende Aufgaben aus den lokalen Daten. Im Spiel kannst du Aufträge mit einem Rechtsklick anheften und Fahrzeuge im HUD reservieren. Beim Handel bleiben Ware und Lieferstand auch im minimierten HUD sichtbar.
 
@@ -89,13 +93,13 @@ Die folgenden Prüfberichte gelten jeweils nur für die angegebene Version und d
 
 ### VirusTotal zu PlayPuls 1.0.0.4
 
-[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Installer](https://www.virustotal.com/gui/file/8f2ef4532de1d744896b7eb158ee2769e416fc964afa04648e8e38a8c31be555) – 1 von 63 Engines meldet einen Verdacht.
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Installer](https://www.virustotal.com/gui/file/518efd15cbfe6b823ad7118801c011e351da188810bb7a14732d78280f42490e) – 1 von 68 Engines meldet einen Verdacht.
 
-[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Programmdatei](https://www.virustotal.com/gui/file/82ca8767607b47489972249f36ba5ec09b1ebb59fa94f4fad7075de64a189cba) – 3 von 69 Engines melden einen Verdacht.
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Programmdatei](https://www.virustotal.com/gui/file/e4a698c50796a15eca1cade3cbd98f2cfa66e44fa7291bd1a96f959e97d40a3a) – 3 von 69 Engines melden einen Verdacht.
 
-[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Portable ZIP](https://www.virustotal.com/gui/file/eb772c3162c7ebbf9cb915916c7cbc1f6a336567b18500f6ca670888ebc455d9) – Keine Erkennung bei 64 Engines.
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.4 – Portable ZIP](https://www.virustotal.com/gui/file/ee052507dd6d64a51be93850463706ec9d3b2c363ac27de2e3297331c435cc7d) – Keine Erkennung bei 64 Engines.
 
-Alle vier Fundnamen waren bereits bei 1.0.0.2 dokumentiert. Die Prüfung des Archivs ersetzt die Prüfung der enthaltenen EXE nicht. [Fundnamen und Prüfungen ohne Ergebnis](VIRUSTOTAL_1.0.0.4.md)
+Der Verdacht bei Setup und Programmdatei bleibt offen. Die Prüfung des Archivs ersetzt die Prüfung der enthaltenen EXE nicht. [Fundnamen und Prüfungen ohne Ergebnis](VIRUSTOTAL_1.0.0.4.md)
 
 ### VirusTotal zu PlayPuls 1.0.0.3
 

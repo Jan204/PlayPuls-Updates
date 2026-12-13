@@ -4,9 +4,9 @@ Die drei Virenscans vom 13. Dezember 2026 sind abgeschlossen. Die SHA-256-Werte 
 
 | Datei | Meldungen | SHA-256 |
 | --- | ---: | --- |
-| [PlayPuls-1.0.0.4-Setup.exe](https://www.virustotal.com/gui/file/8f2ef4532de1d744896b7eb158ee2769e416fc964afa04648e8e38a8c31be555) | 1 von 63 | `8f2ef4532de1d744896b7eb158ee2769e416fc964afa04648e8e38a8c31be555` |
-| [PlayPuls.exe](https://www.virustotal.com/gui/file/82ca8767607b47489972249f36ba5ec09b1ebb59fa94f4fad7075de64a189cba) | 3 von 69 | `82ca8767607b47489972249f36ba5ec09b1ebb59fa94f4fad7075de64a189cba` |
-| [PlayPuls-1.0.0.4-Portable.zip](https://www.virustotal.com/gui/file/eb772c3162c7ebbf9cb915916c7cbc1f6a336567b18500f6ca670888ebc455d9) | 0 von 64 | `eb772c3162c7ebbf9cb915916c7cbc1f6a336567b18500f6ca670888ebc455d9` |
+| [PlayPuls-1.0.0.4-Setup.exe](https://www.virustotal.com/gui/file/518efd15cbfe6b823ad7118801c011e351da188810bb7a14732d78280f42490e) | 1 von 68 | `518efd15cbfe6b823ad7118801c011e351da188810bb7a14732d78280f42490e` |
+| [PlayPuls.exe](https://www.virustotal.com/gui/file/e4a698c50796a15eca1cade3cbd98f2cfa66e44fa7291bd1a96f959e97d40a3a) | 3 von 69 | `e4a698c50796a15eca1cade3cbd98f2cfa66e44fa7291bd1a96f959e97d40a3a` |
+| [PlayPuls-1.0.0.4-Portable.zip](https://www.virustotal.com/gui/file/ee052507dd6d64a51be93850463706ec9d3b2c363ac27de2e3297331c435cc7d) | 0 von 64 | `ee052507dd6d64a51be93850463706ec9d3b2c363ac27de2e3297331c435cc7d` |
 
 ## Welche Meldungen sind bekannt?
 
@@ -17,14 +17,12 @@ Die drei Virenscans vom 13. Dezember 2026 sind abgeschlossen. Die SHA-256-Werte 
 | Programmdatei | SecureAge | `Malicious` |
 | Programmdatei | Skyhigh (SWG) | `BehavesLike.Win64.Backdoor.wc` |
 
-Alle vier Anbieter meldeten bei [Version 1.0.0.2](https://github.com/Jan204/PlayPuls-Updates/blob/main/VIRUSTOTAL_1.0.0.2.md) dieselben Fundnamen. Beim korrigierten Paket von [Version 1.0.0.3](https://github.com/Jan204/PlayPuls-Updates/blob/main/VIRUSTOTAL_1.0.0.3.md) meldeten Trapmine, Arctic Wolf und SecureAge dieselben Verdachtsfälle. Bei Skyhigh lief damals die Zeit für die Prüfung der EXE ab.
-
-Die Übereinstimmung mit früheren Meldungen belegt keinen Fehlalarm. Die Einstufung von Skyhigh allein belegt auch keine Hintertür. Für die aktuelle Programmdatei ist der Verdacht offen.
+Beim [vorherigen Paket von 1.0.0.4](https://github.com/Jan204/PlayPuls-Updates/blob/be9717e407c3143c8c2d2946f1c6345d5052ee2c/VIRUSTOTAL_1.0.0.4.md) meldeten dieselben vier Anbieter dieselben Fundnamen. Der Vergleich allein klärt den Verdacht nicht. Insbesondere lässt sich aus der Skyhigh-Meldung weder eine Hintertür noch ein Fehlalarm ableiten.
 
 ## Prüfungen ohne Ergebnis
 
-- **Setup.** ClamAV überschritt das Zeitlimit. Bei Avast, AVG, Rising, Skyhigh (SWG) und Trellix ENS scheiterte die Prüfung. Avast-Mobile, BitDefenderFalx, Symantec Mobile Insight und Trustlook unterstützten den Dateityp nicht.
+- **Setup.** ClamAV überschritt das Zeitlimit. Avast-Mobile, BitDefenderFalx, Symantec Mobile Insight und Trustlook unterstützten den Dateityp nicht.
 - **Programmdatei.** Avast-Mobile, BitDefenderFalx, Symantec Mobile Insight und Trustlook unterstützten den Dateityp nicht.
-- **Portable ZIP.** ClamAV und Skyhigh (SWG) überschritten das Zeitlimit. Bei Trustlook scheiterte die Prüfung. Arctic Wolf, BitDefenderFalx, Palo Alto Networks, SecureAge, Symantec Mobile Insight und Trapmine unterstützten den Dateityp nicht.
+- **Portable ZIP.** Tamiza und ClamAV überschritten das Zeitlimit. Bei Trustlook scheiterte die Prüfung. Arctic Wolf, BitDefenderFalx, Palo Alto Networks, SecureAge, Symantec Mobile Insight und Trapmine unterstützten den Dateityp nicht.
 
-Beim Hochladen wies VirusTotal auf die Größenbegrenzung für Archive hin. Das Ergebnis der ZIP gilt für das Archiv als Ganzes. Keiner der drei Anbieter, die die EXE beanstandeten, lieferte für die ZIP ein Ergebnis. Der separate Bericht zur Programmdatei bleibt deshalb wichtig.
+VirusTotal wies beim Hochladen auf die Größenbegrenzung für Archive hin. Das Ergebnis gilt für die ZIP als Ganzes. Für die enthaltene Programmdatei gilt der separate EXE-Bericht. Alle 1.648 Programmdateien im entpackten Setup stimmen bytegenau mit den Dateien im ZIP überein.
