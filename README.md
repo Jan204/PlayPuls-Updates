@@ -21,45 +21,7 @@ Die Hofkarte im Tool zeigt Felder und passende Aufgaben aus den lokalen Daten. I
 
 [Alle Änderungen in 1.0.0.4](PATCHNOTES_1.0.0.4.md) · [LS25-Mod 1.0.0.2](PATCHNOTES_MOD_1.0.0.2.md)
 
-## Neu in 1.0.0.3
-
-Nach Start oder Stopp zählt PlayPuls drei Sekunden herunter und aktualisiert den Serverstatus und die Modangebote. Beim Modupdate berechnet die App die Prüfsumme der alten ZIP direkt während der Übertragung. Dadurch entfällt die lokale Sicherungsdatei. [Patchnotes 1.0.0.3](PATCHNOTES_1.0.0.3.md)
-
-PlayPuls zeigt ein beim Start gefundenes Programmupdate automatisch an, sobald laufende Aktionen abgeschlossen sind. Wer bereits die erste Fassung von 1.0.0.3 installiert hat, kann das korrigierte Setup manuell darüber installieren.
-
-## Neu in 1.0.0.2
-
-PlayPuls fragt vor Tool-Downloads nach, merkt sich die Freigabe für denselben lokalen Spielstand und öffnet bei Bedarf das Webformular „Localer Dedi Server“. Bei kurzzeitig gesperrten Antwortdateien versucht PlayPuls den Austausch erneut. [Patchnotes 1.0.0.2](PATCHNOTES_1.0.0.2.md) · [Mod 0.0.0.9](PATCHNOTES_MOD_0.0.0.9.md)
-
-## Neu in 1.0.0.1
-
-Im Modordner steht der geprüfte Modstand direkt neben „PlayPuls-Mod“. Lila, Pink, freie Farbauswahl und ein eigenes Hintergrundbild sind in den Darstellungseinstellungen verfügbar. Bei neuen selbst gehosteten Spielständen fragt das Tool vor der Übertragung der Serverdaten. [Patchnotes 1.0.0.1](PATCHNOTES_1.0.0.1.md)
-
-## Neu in 1.0.0
-
-Die Windows-App erhält eine neue Navigation und eine Serverübersicht,
-die den letzten gespeicherten Stand sofort anzeigen kann. Das Farbschema
-folgt standardmäßig Windows. Hell und Dunkel lassen sich fest wählen.
-Der Hofbestand zeigt Felder, Grundstücke, Tiere, Produktionen und sonstige
-Anlagen auch ohne laufendes Spiel. Ein Rechtsklick öffnet die verfügbaren
-Erstellaktionen. Der ModHub lädt im lokalen Spielmodus bei geöffneter App
-die öffentliche Liste. Der 1:1-Modabgleich zeigt anstehende Änderungen vor
-dem ersten Abgleich zur Bestätigung an. [Patchnotes 1.0.0](PATCHNOTES_1.0.0.md)
-
-## Versionshistorie
-
-- [1.0.0.4](PATCHNOTES_1.0.0.4.md)
-- [1.0.0.3](PATCHNOTES_1.0.0.3.md)
-- [1.0.0.2](PATCHNOTES_1.0.0.2.md)
-- [1.0.0.1](PATCHNOTES_1.0.0.1.md)
-- [1.0.0](PATCHNOTES_1.0.0.md)
-- [0.0.0.8 · Teststand](PATCHNOTES_0.0.0.8.md)
-- [0.0.0.7](PATCHNOTES_0.0.0.7.md)
-- [0.0.0.6](PATCHNOTES_0.0.0.6.md)
-- [0.0.0.5](PATCHNOTES_0.0.0.5.md)
-- [0.0.0.4](PATCHNOTES_0.0.0.4.md)
-- [0.0.0.3](PATCHNOTES_0.0.0.3.md)
-- [0.0.0.2](PATCHNOTES_0.0.0.2.md)
+Ältere Änderungen findest du in der [Versionshistorie](https://github.com/Jan204/PlayPuls-Updates/releases) und im Tool unter **Info & Hilfe → Version**.
 
 ## Was bietet das Tool?
 
