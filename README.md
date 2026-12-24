@@ -2,14 +2,12 @@
 
 Die PlayPuls-App für **Windows 64-Bit (x64)** verbindet deinen PC und die PlayPuls-Mod für Landwirtschafts-Simulator 25 mit deiner PlayPuls-Community. Eine 32-Bit-Ausgabe wird nicht angeboten.
 
-**PlayPuls 1.0.0.4 für Windows.** Das Setup und das
+**PlayPuls 1.0.0.5 für Windows.** Das Setup und das
 Portable-Paket enthalten die PlayPuls-Mod 1.0.0.2 und die vollständige
 Versionshistorie als `readme.html` und `readme.txt`. Die HTML-Übersicht
 ist am Ende der Installation und unter **Info & Hilfe → Version** erreichbar.
 
-[Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Öffentlich verfügbare Version](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung für 1.0.0.4](INSTALLATION.md)
-
-**Korrektur für 1.0.0.4.** Wenn du 1.0.0.4 bereits nutzt, lade das aktuelle Setup manuell herunter und installiere es bei geschlossenem PlayPuls und LS25. Bei gleicher Versionsnummer bietet das Tool kein automatisches Update an. Die Mod bleibt bei 1.0.0.2.
+[Programm, Bilder und FAQ](https://play-puls.de/ls-tool) · [Öffentlich verfügbare Version](https://github.com/Jan204/PlayPuls-Updates/releases/latest) · [Installationsanleitung für 1.0.0.5](INSTALLATION.md)
 
 ## So funktioniert die Verbindung
 
@@ -17,11 +15,11 @@ ist am Ende der Installation und unter **Info & Hilfe → Version** erreichbar.
 
 Für Online-Funktionen arbeiten App und Mod zusammen. Die Mod kann Aufgaben, Handel und den lokalen Fuhrpark auch offline ohne App und ohne Code verwenden. Offline-Planungen bleiben lokal, bis du sie nach einer späteren Verbindung ausdrücklich zur Übertragung bestätigst.
 
-## Neu in 1.0.0.4
+## Neu in 1.0.0.5
 
-Die Hofkarte im Tool zeigt Felder und passende Aufgaben aus den lokalen Daten. Im Spiel kannst du Aufträge mit einem Rechtsklick anheften und Fahrzeuge im HUD reservieren. Beim Handel bleiben Ware und Lieferstand auch im minimierten HUD sichtbar.
+Der 1:1-Abgleich erkennt auch Mods mit gleicher Versionsnummer und abweichender Dateigröße. Du kannst Verlauf und Meldungen getrennt filtern, die Anmeldedaten im Webinterface vorausfüllen lassen und Feldgrenzen direkt auf dem passenden Kartenbild sehen.
 
-[Alle Änderungen in 1.0.0.4](PATCHNOTES_1.0.0.4.md) · [LS25-Mod 1.0.0.2](PATCHNOTES_MOD_1.0.0.2.md)
+[Alle Änderungen in 1.0.0.5](PATCHNOTES_1.0.0.5.md) · [LS25-Mod 1.0.0.2](PATCHNOTES_MOD_1.0.0.2.md)
 
 Ältere Änderungen findest du in der [Versionshistorie](https://github.com/Jan204/PlayPuls-Updates/releases) und im Tool unter **Info & Hilfe → Version**.
 
@@ -42,7 +40,7 @@ Welche Daten und Aktionen verfügbar sind, hängt von deiner Discord-Community, 
 
 ## Download und Installation
 
-Der Installer und das Portable-Paket für 1.0.0.4 setzen Windows mit 64 Bit voraus. Für das Portable-Paket den gesamten Inhalt entpacken und anschließend `PlayPuls.exe` öffnen. Die öffentlich verfügbaren Pakete stehen bei den [Downloads](https://github.com/Jan204/PlayPuls-Updates/releases/latest).
+Der Installer und das Portable-Paket für 1.0.0.5 setzen Windows mit 64 Bit voraus. Für das Portable-Paket den gesamten Inhalt entpacken und anschließend `PlayPuls.exe` öffnen. Die öffentlich verfügbaren Pakete stehen bei den [Downloads](https://github.com/Jan204/PlayPuls-Updates/releases/latest).
 
 [Zur Installation und Einrichtung der veröffentlichten Version](https://github.com/Jan204/PlayPuls-Updates/blob/main/INSTALLATION.md)
 
@@ -88,6 +86,14 @@ Private Online-Daten aus dem App-Cache erfordern weiterhin eine aktuelle Rechtep
 ## Hilfe
 
 Die folgenden Prüfberichte gelten jeweils nur für die angegebene Version und die darin genannten Dateien.
+
+### VirusTotal zu PlayPuls 1.0.0.5
+
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.5 – Installer](https://www.virustotal.com/gui/file/13d43435c6e300a4dc9200eec5199a5a1d882078085fd53542a19a151f29f776) – 2 von 69 Engines melden einen Verdacht.
+
+[VirusTotal-Prüfbericht für PlayPuls 1.0.0.5 – Programmdatei](https://www.virustotal.com/gui/file/5ad1493f4759f34deeeea796c83f1b642839820c28026aa0c3fc4c0b119513f0) – 4 von 70 Engines melden einen Verdacht.
+
+Microsoft meldet bei der enthaltenen PlayPuls.exe den Verdacht `Trojan:Win32/Wacatac.B!ml`. Die Ursache ist ungeklärt. [Fundnamen und Prüfungen ohne Ergebnis](VIRUSTOTAL_1.0.0.5.md)
 
 ### VirusTotal zu PlayPuls 1.0.0.4
 

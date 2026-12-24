@@ -1,4 +1,4 @@
-# PlayPuls 1.0.0.4 einrichten
+# PlayPuls 1.0.0.5 einrichten
 
 Windows 64-Bit (x64). [Anleitung und FAQ](https://play-puls.de/ls-tool)
 
@@ -63,7 +63,7 @@ Ein früher eingerichteter ergänzender Abgleich wird erst durch bewusstes Aus- 
 - Mittlere Maustaste: Mausfunktion bei geöffnetem HUD ein- oder ausschalten.
 - HUD-Kopfzeile ziehen: HUD verschieben.
 - „Alle Anzeigen“: größere Übersicht zum gewählten Reiter öffnen.
-- „Version 1.0.0.4“ unter Info & Hilfe: die Versionsübersicht öffnen.
+- „Version 1.0.0.5“ unter Info & Hilfe: die Versionsübersicht öffnen.
 
 Wenn Daten fehlen, zuerst Community, Server, Bereich / Hof und Rechte prüfen. Anschließend den Verbindungsstatus unter Einstellungen → Verbindung & Diagnose ansehen. Bei einem abgelaufenen Code einen neuen anfordern. „Verbindung trennen“ entfernt den lokalen Zugang auch dann, wenn eine Online-Abmeldung nicht bestätigt werden kann.
 
@@ -71,7 +71,7 @@ Im Offline-Modus werden keine Kontodaten aus der Webseite geladen. Eine leere Of
 
 Ist das Spiel noch geöffnet, können Modinstallation, Ordnerwechsel und automatische Downloads warten. LS25 vollständig beenden und danach erneut versuchen.
 
-Der Installer bietet „Versionsübersicht öffnen?“ als freiwillige Auswahl an. Unter der Kurzfassung kannst du „Vollständige Patchnotes“ aufklappen. Du findest die Übersichten auch unter Info & Hilfe → Version 1.0.0.4.
+Der Installer bietet „Versionsübersicht öffnen?“ als freiwillige Auswahl an. Unter der Kurzfassung kannst du „Vollständige Patchnotes“ aufklappen. Du findest die Übersichten auch unter Info & Hilfe → Version 1.0.0.5.
 
 Unter Einstellungen → Darstellung kannst du eine vorgegebene oder eigene Akzentfarbe wählen und ein JPG-, PNG- oder WebP-Bild als Hintergrund verwenden. PlayPuls speichert Farbschema und Akzentfarbe sofort.
 
@@ -92,7 +92,7 @@ Verwende die mitgelieferte PlayPuls-Mod 1.0.0.2. Nach der Spielverbindung zeigt 
 
 Bei einer eingerichteten Dedicated-Feldquelle übernimmt die App die bestätigte Serverzeitzone und überträgt vollständige, frische Feldproben. Die Website zeigt Kartenbild und Feldumrisse an, wenn die passende Quelle diese Daten liefert.
 
-Die Änderungen stehen in der lokalen Versionsübersicht unter Info & Hilfe → Version 1.0.0.4.
+Die Änderungen stehen in der lokalen Versionsübersicht unter Info & Hilfe → Version 1.0.0.5.
 
 ## PlayPuls Mod separat aktualisieren
 
