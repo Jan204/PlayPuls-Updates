@@ -37,7 +37,7 @@ Für Windows mit 64 Bit. Für das Release 0.0.0.7 werden der `.exe`-Installer, d
 
 [Zur Installation und Einrichtung der veröffentlichten Version](https://github.com/Jan204/PlayPuls-Updates/blob/main/INSTALLATION.md)
 
-**1:1-Sync:** Wenn du ihn aktivierst, hat der Serverstand Vorrang. Lokale Mod-ZIPs mit abweichender Version werden ersetzt und zusätzliche lokale Mod-ZIPs gelöscht. Andere Dateien und Unterordner bleiben bestehen. Eigene Modänderungen vorher außerhalb des Modordners sichern. Während LS25 läuft, wartet der automatische Download; manuelle Mod-Downloads bleiben ergänzend.
+**1:1-Sync:** Bei unterschiedlichen Versionen zwischen Lokal und Server fragt die App nach. „Lokal behalten“ fragt zusätzlich, ob die Mod auch auf den Server hochgeladen werden soll; ohne Zustimmung bleibt die Server-Version bestehen. Die lokale Auswahl wird für dieses Versionspaar gemerkt. Zusätzliche lokale Mod-ZIPs werden weiterhin gelöscht. Andere Dateien und Unterordner bleiben bestehen. Eigene Modänderungen vorher außerhalb des Modordners sichern. Während LS25 läuft, wartet der automatische Download; manuelle Mod-Downloads bleiben ergänzend. Bei Übertragungsfehlern erscheint ein Fehlerfenster; die Automatik pausiert bis zum Fortsetzen über Sync.
 
 ## Häufige Fragen
 
@@ -78,9 +78,21 @@ Private Online-Daten aus dem App-Cache erfordern weiterhin eine aktuelle Rechtep
 
 ## Hilfe
 
-### VirusTotal zu 0.0.0.7 – noch offen
+### VirusTotal zu 0.0.0.7
 
-Die finalen Dateien sind noch nicht abschließend geprüft. Vor Veröffentlichung werden die dateigenauen Berichte ergänzt. [Prüfstatus](VIRUSTOTAL_0.0.0.7.md).
+[VirusTotal-Prüfbericht für PlayPuls 0.0.0.7 – Installer](https://www.virustotal.com/gui/file/d8617d5f7f0df0b9a88f732b664b0c35fcbe0fc51a7813c648fe1709c6e64d5c) – 1 von 67 Engines meldet einen Verdacht.
+
+[VirusTotal-Prüfbericht für PlayPuls 0.0.0.7 – Programmdatei](https://www.virustotal.com/gui/file/abbe0f70d961698d4ab1a0f4fa1a5b49e6f4dcc408a0d8d9bf4fe5965c7b3fa1) – 3 von 70 Engines melden einen Verdacht.
+
+Mehrere Meldungen entsprechen früheren Scans. Eine Bestätigung als Fehlalarm durch die Hersteller steht aus. [Fundnamen, Prüfsummen und Einordnung](VIRUSTOTAL_0.0.0.7.md)
+
+### VirusTotal zum älteren 0.0.0.7-Testbuild vom 04.11.2026
+
+[VirusTotal-Prüfbericht für PlayPuls 0.0.0.7 – Installer](https://www.virustotal.com/gui/file/af843c7ef2620312e7cf9b5b6033ceb62b2168bea7e3eab4f4ac17862c7488d8) – 1 von 68 Engines meldet einen Verdacht.
+
+[VirusTotal-Prüfbericht für PlayPuls 0.0.0.7 – Programmdatei](https://www.virustotal.com/gui/file/0a0e5604a0a1671ad4c5e90314b1f01edc169585be1eb70506c8a79793757ce1) – 4 von 71 Engines melden einen Verdacht.
+
+Die Berichte gelten für den Testbuild vom 04.11.2026 mit den angegebenen SHA-256-Prüfsummen. Die Verdachtsmeldungen sind nicht als Fehlalarme bestätigt. [Fundnamen, Prüfsummen und Einordnung](VIRUSTOTAL_0.0.0.7.md)
 
 ### Frühere VirusTotal-Berichte zu 0.0.0.6
 

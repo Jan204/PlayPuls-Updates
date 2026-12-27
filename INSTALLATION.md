@@ -82,7 +82,7 @@ Wer bereits ein lokales Testpaket 0.0.0.7 nutzt, installiert den öffentlichen I
 
 ## Automatische Feldübertragung
 
-App auf 0.0.0.7 aktualisieren und das mitgelieferte Modpaket verwenden (Modversion weiterhin 0.0.0.5). Nach der Code-Verbindung werden vollständige, frische Dedicated-Feldproben automatisch zur Website übertragen. Die App übernimmt eine von der Websiteverwaltung eingerichtete Feldquelle und Serverzeitzone automatisch. Zusätzliche Kennungseingabe und Ingame-Admin-Anmeldung sind nicht erforderlich. Im Offline-Modus erfolgt keine Feldübertragung.
+App auf 0.0.0.7 aktualisieren und die mitgelieferte PlayPuls-Mod 0.0.0.6 verwenden. Nach der Code-Verbindung werden vollständige, frische Dedicated-Feldproben automatisch zur Website übertragen. Die App übernimmt eine von der Websiteverwaltung eingerichtete Feldquelle und Serverzeitzone automatisch. Zusätzliche Kennungseingabe und Ingame-Admin-Anmeldung sind nicht erforderlich. Im Offline-Modus erfolgt keine Feldübertragung.
 
 [Bekannte Einschränkungen und Patchnotes](PATCHNOTES_0.0.0.7.md).
 
